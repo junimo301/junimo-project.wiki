@@ -16,9 +16,9 @@
 ## Lottery
 | Responsibilities | Collaborators |
 | --- | --- |
-| Track status of lottery | |
+| Track status of lottery - ? | |
 | Associate with an event | Event |
-| Hold draw status | |
+| Hold draw status - like just store ? | |
 | Provide winner selection config | lotteryActivity |
 
 ## Entry
@@ -26,7 +26,7 @@
 | --- | --- |
 | Link user to lottery | User, Lottery |
 | Track entry time | |
-| Store result status | lotteryActivity |
+| Track Win/Loss status | lotteryActivity |
 
 ## Notification
 | Responsibilities | Collaborators |
@@ -34,7 +34,7 @@
 | Notify winners | User |
 | Notify losers | User |
 
-## lotteryActivity
+## LotteryActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Validate entry requests | Lottery, User, Entry|
