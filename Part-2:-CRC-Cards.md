@@ -2,9 +2,9 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Stores user information | |
-| Request entry into a lottery | lotteryActivity |
+| Request entry into a lottery | LotteryActivity |
 | View entry status | Entry |
-| Claim winnings | lotteryActivity, Notification |
+| Claim winnings | LotteryActivity, Notification |
 
 ## Event
 | Responsibilities | Collaborators |
@@ -18,14 +18,14 @@
 | --- | --- |
 | Track status of lottery | |
 | Associate with an event | Event |
-| Provide winner selection config | lotteryActivity |
+| Provide winner selection config | LotteryActivity |
 
 ## Entry
 | Responsibilities | Collaborators |
 | --- | --- |
 | Link user to lottery | User, Lottery |
 | Track entry time | |
-| Track Win/Loss status | lotteryActivity |
+| Track Win/Loss status | LotteryActivity |
 
 ## Notification
 | Responsibilities | Collaborators |
