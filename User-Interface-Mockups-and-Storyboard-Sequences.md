@@ -1,6 +1,7 @@
 Storyboard Screen Description:
-
 <img width="926" height="899" alt="Editing User Interface Mockups and Storyboard Sequences · junimo301_junimo-project Wiki - Google Chrome 2026-02-24 4_56_29 AM" src="https://github.com/user-attachments/assets/a92327ee-baf0-4fa2-82b9-751c00cb5631" />
+<img width="1105" height="821" alt="Editing User Interface Mockups and Storyboard Sequences · junimo301_junimo-project Wiki - Google Chrome 2026-02-24 4_57_57 AM" src="https://github.com/user-attachments/assets/f4cf0206-bf0e-4ae9-9b15-162f6d1a6e14" />
+
 
 
 
