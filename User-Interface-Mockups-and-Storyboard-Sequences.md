@@ -1,5 +1,9 @@
 Storyboard Screen Description:
 
+<img width="1834" height="826" alt="Captures - File Explorer 2026-02-24 4_50_00 AM" src="https://github.com/user-attachments/assets/3490e663-c264-465b-bb60-f580fa01b49d" />
+<img width="1637" height="800" alt="Untitled – Figma - Google Chrome 2026-02-24 4_50_09 AM" src="https://github.com/user-attachments/assets/136df6e2-9e01-4ee9-99d7-597422d7b3f6" />
+<img width="1856" height="692" alt="Untitled – Figma - Google Chrome 2026-02-24 4_51_16 AM" src="https://github.com/user-attachments/assets/c064c784-1bdc-4c7c-af45-1fcd94659fea" />
+<img width="1339" height="748" alt="Untitled – Figma - Google Chrome 2026-02-24 4_51_26 AM" src="https://github.com/user-attachments/assets/ff05fa13-30d5-410c-bb90-d01f22ec6550" />
 
 
 Storyboard Sequences:
