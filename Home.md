@@ -1,1 +1,3 @@
-Welcome to the junimo-project wiki!
+## Welcome to the Junimo-Project wiki!
+
+Team Members
