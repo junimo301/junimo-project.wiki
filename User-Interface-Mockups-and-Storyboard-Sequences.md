@@ -3,14 +3,5 @@ Storyboard Screen Description:
 
 
 Storyboard Sequences:
-
-User Actions
-
-<img width="726" height="822" alt="Cmput301 App – Figma - Google Chrome 2026-02-24 3_04_37 AM" src="https://github.com/user-attachments/assets/74d4558a-9295-4f9a-ad5f-77ff09e90de9" />
-
-
-Organizer Actions
-
-<img width="738" height="800" alt="Cmput301 App – Figma - Google Chrome 2026-02-24 3_04_23 AM" src="https://github.com/user-attachments/assets/3771fade-447d-4792-92ee-8aa13eab896f" />
-
-Admin Actions
+<img width="733" height="851" alt="Cmput301 App – Figma - Google Chrome 2026-02-24 3_10_47 AM" src="https://github.com/user-attachments/assets/35fbf6d6-d519-4954-827b-486997166ddd" />
+<img width="669" height="764" alt="Editing User Interface Mockups and Storyboard Sequences · junimo301_junimo-project Wiki - Google Chrome 2026-02-24 3_12_53 AM" src="https://github.com/user-attachments/assets/f291652e-7534-4cf9-9f91-e761b637abf7" />
