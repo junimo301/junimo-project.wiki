@@ -32,6 +32,7 @@
 | --- | --- |
 | Notify winners | User |
 | Notify losers | User |
+| Announcement from organizer | User |
 
 ## LotteryActivity
 | Responsibilities | Collaborators |
