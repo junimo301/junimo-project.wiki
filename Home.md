@@ -8,6 +8,9 @@ Welcome to the Junimo-Project wiki!
 * Kasper Marsh : kpmarsh
 * Anica Horseman : ahorsema
 
+**Meeting Minutes**
+https://docs.google.com/document/d/1AFlRAr3k2Gsru3piaxHCNlWkRHQoVZtFbnqs-OfUBJE/edit?usp=sharing
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 [Project 2 Deliverables](https://ualberta-cmput301.github.io/projects/project_part2.html)
