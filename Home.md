@@ -27,4 +27,3 @@ Sprint planning: https://docs.google.com/document/d/1SW6MYmweL8A9eZQQLnokhQ2gAyX
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Project 4 Deliverables**
