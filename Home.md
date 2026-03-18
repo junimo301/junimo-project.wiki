@@ -11,6 +11,9 @@ Welcome to the Junimo-Project wiki!
 **Meeting Minutes**
 https://docs.google.com/document/d/1AFlRAr3k2Gsru3piaxHCNlWkRHQoVZtFbnqs-OfUBJE/edit?usp=sharing
 
+*Bug Tracking Spreadsheet*
+https://docs.google.com/spreadsheets/d/1FUqaFYKW6CYgpF5WkA-O0_QykdojtU5BO2yLHLkEovk/edit?usp=sharing
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 [Project 2 Deliverables](https://ualberta-cmput301.github.io/projects/project_part2.html)
